@@ -1,0 +1,8 @@
+/hf_radar_winter_NA100.csv
+/0[1-9]_*/
+/1[0-3]_*/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
