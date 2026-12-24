@@ -14,7 +14,7 @@ Validation selected 48-hour lags and one auxiliary location. Across 636 primary 
 
 ## Reproducing the analysis
 
-1. Obtain the project-specific `hf_radar_winter_NA100.csv` and place it in the repository root. The ZIP did not include this input. The upstream source is the [NOAA IOOS HF radar dataset](https://doi.org/10.25921/2rkz-8443). For the original run, the CSV needs the study's 6 km Mid-Atlantic subset from January 25 through March 31, 2025, on the 1,583-hour UTC calendar used in the scripts. Required columns are `lat`, `lon`, `time`, `u`, `v`, and `imputation`. See Section 2 of the report for the data definition.
+1. Obtain the project-specific `hf_radar_winter_NA100.csv` and place it in the repository root. The upstream source is the [NOAA IOOS HF radar dataset](https://doi.org/10.25921/2rkz-8443). For the original run, the CSV needs the study's 6 km Mid-Atlantic subset from January 25 through March 31, 2025, on the 1,583-hour UTC calendar used in the scripts. Required columns are `lat`, `lon`, `time`, `u`, `v`, and `imputation`. See Section 2 of the report for the data definition.
    Keep the CSV in your local checkout or in private storage. The repository’s `.gitignore` excludes the expected CSV and the numbered output folders. To share the input with collaborators, grant them access through private storage and have each collaborator place a local copy in the repository root.
 2. Install the R packages used by the scripts.
 
